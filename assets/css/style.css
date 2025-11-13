@@ -804,6 +804,13 @@ a:hover{
     background-color: transparent;
     border: 1px solid var(--bg-color);
 }
+
+#projects .project-card .col-3.align-middle {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
 /* ============================================================
    🧱 Imágenes de las project cards (solo en #projects)
    ============================================================ */
